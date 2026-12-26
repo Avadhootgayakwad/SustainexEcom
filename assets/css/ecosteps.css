@@ -1,0 +1,885 @@
+/* ==================================================
+   SUSTAINEXECOM — ECOSTEPS
+   Sustainable Lifestyle & Daily Action Workspace
+   Design System: Neumorphism / Soft UI
+================================================== */
+
+
+/* ==================================================
+   01. HERO SECTION
+================================================== */
+
+.ecosteps-hero {
+    padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.ecosteps-hero-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    padding: clamp(1.5rem, 4vw, 4rem);
+    background: var(--color-surface);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-lg);
+}
+
+.ecosteps-hero-content {
+    min-width: 0;
+}
+
+.ecosteps-hero-content h1 {
+    margin-block: 1.25rem;
+    font-size: var(--font-h1);
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+}
+
+.ecosteps-hero-content h1 span {
+    display: block;
+    color: var(--color-secondary);
+}
+
+.ecosteps-hero-content p {
+    max-width: 580px;
+    margin-bottom: 2rem;
+    color: var(--color-muted);
+    font-size: var(--font-md);
+    line-height: 1.85;
+}
+
+.eco-hero-principles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2rem;
+}
+
+.eco-hero-principles span {
+    padding: 8px 14px;
+    color: var(--color-primary);
+    font-size: var(--font-xs);
+    font-weight: 700;
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-inset);
+}
+
+
+/* HERO VISUAL */
+
+.eco-hero-visual {
+    position: relative;
+    min-width: 0;
+    width: 100%;
+}
+
+.eco-hero-image {
+    padding: 14px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.eco-hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+}
+
+.eco-floating-card {
+    position: absolute;
+    right: -12px;
+    bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 190px;
+    padding: 20px;
+    background: var(--color-surface);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    animation: ecoFloat 5s ease-in-out 2;
+}
+
+.eco-floating-card strong {
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.eco-floating-card span {
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
+
+@keyframes ecoFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+
+/* ==================================================
+   02. DAILY TRACKER WORKSPACE
+================================================== */
+
+.eco-tracker-shell {
+    min-width: 0;
+    padding: clamp(1rem, 4vw, 3rem);
+    background: var(--color-surface);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+#eco-loading {
+    padding: 2rem;
+    text-align: center;
+    color: var(--color-muted);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-tracker-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.eco-tracker-heading h3 {
+    margin-top: 0.5rem;
+}
+
+.eco-reset-button {
+    min-height: 48px;
+    padding: 12px 22px;
+    color: var(--color-danger);
+    font-weight: 700;
+    background: var(--color-surface);
+    border: 1px solid transparent;
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-sm);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.eco-reset-button:hover {
+    border-color: var(--color-danger);
+}
+
+.eco-reset-button:active {
+    box-shadow: var(--shadow-inset);
+}
+
+
+/* ==================================================
+   03. KPI DASHBOARD
+================================================== */
+
+.eco-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.eco-metric {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.6rem;
+    min-width: 0;
+    min-height: 165px;
+    padding: clamp(1rem, 2vw, 1.5rem);
+    text-align: center;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-normal);
+}
+
+.eco-metric::before {
+    content: "";
+    width: 34px;
+    height: 4px;
+    margin: 0 auto 0.5rem;
+    background: var(--color-primary);
+    border-radius: var(--radius-full);
+}
+
+.eco-metric span {
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
+
+.eco-metric strong {
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.eco-metric small {
+    color: var(--color-muted);
+    font-size: var(--font-xs);
+}
+
+
+/* ==================================================
+   04. PROGRESS VISUALIZATION
+================================================== */
+
+.eco-progress-panel {
+    padding: clamp(1rem, 3vw, 2rem);
+    margin-bottom: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-progress-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.eco-progress-heading h3 {
+    font-size: var(--font-lg);
+}
+
+.eco-progress-heading span {
+    color: var(--color-primary);
+    font-weight: 800;
+}
+
+.eco-progress-track {
+    height: 24px;
+    padding: 4px;
+    overflow: hidden;
+    background: var(--color-surface);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-progress-fill {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+    border-radius: var(--radius-full);
+    transition: width 450ms ease;
+}
+
+.eco-progress-panel p {
+    margin-top: 1rem;
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+}
+
+
+/* ==================================================
+   05. SEARCH AND FILTER TOOLBAR
+================================================== */
+
+.eco-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: clamp(1rem, 3vw, 1.75rem);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-toolbar > div {
+    min-width: 0;
+}
+
+.eco-toolbar label {
+    display: block;
+    margin-bottom: 0.6rem;
+    color: var(--color-heading);
+    font-size: var(--font-sm);
+    font-weight: 700;
+}
+
+.eco-toolbar input[type="search"],
+.eco-toolbar select {
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 16px;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-inset);
+    transition: border-color var(--transition-normal);
+}
+
+.eco-toolbar input[type="search"]:focus,
+.eco-toolbar select:focus {
+    border-color: var(--color-primary);
+}
+
+.eco-toolbar input::placeholder {
+    color: var(--color-muted);
+}
+
+.eco-filter-option {
+    grid-column: 1 / -1;
+}
+
+.eco-filter-option label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.eco-filter-option input {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    accent-color: var(--color-primary);
+}
+
+.eco-result-count {
+    margin-block: 1.5rem;
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+    font-weight: 600;
+}
+
+
+/* ==================================================
+   06. INTERACTIVE ACTIVITY CARDS
+================================================== */
+
+.eco-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.eco-action-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+    padding: 1.5rem;
+    background: var(--color-surface);
+    border: 2px solid transparent;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.eco-action-card.is-completed {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-action-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.eco-action-category {
+    color: var(--color-primary);
+    font-size: var(--font-xs);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.eco-action-difficulty {
+    padding: 5px 10px;
+    color: var(--color-muted);
+    font-size: var(--font-xs);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-action-card h3 {
+    color: var(--color-heading);
+    font-size: 1.15rem;
+    line-height: 1.45;
+}
+
+.eco-action-description {
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+    line-height: 1.75;
+}
+
+
+/* ENVIRONMENTAL BENEFIT PANEL */
+
+.eco-action-benefit {
+    padding: 14px;
+    margin-top: auto;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-action-benefit strong {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--color-primary);
+    font-size: var(--font-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.eco-action-benefit p {
+    color: var(--color-text);
+    font-size: var(--font-sm);
+}
+
+
+/* ACTIVITY CHECKBOX */
+
+.eco-action-check {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 10px 12px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    font-size: var(--font-sm);
+    font-weight: 700;
+}
+
+.eco-action-check input {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    accent-color: var(--color-primary);
+    cursor: pointer;
+}
+
+.eco-action-check:focus-within {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.is-completed .eco-action-check {
+    color: var(--color-primary);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-empty {
+    grid-column: 1 / -1;
+    padding: 2rem;
+    color: var(--color-muted);
+    text-align: center;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-inset);
+}
+
+
+/* ==================================================
+   07. PRIVACY AND DATA TRANSPARENCY
+================================================== */
+
+.eco-storage-note {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-storage-note strong {
+    color: var(--color-primary);
+}
+
+.eco-storage-note p {
+    margin-top: 0.5rem;
+}
+
+
+/* ==================================================
+   08. SUSTAINABLE LIFESTYLE GUIDE
+================================================== */
+
+.eco-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.eco-guide-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 12px;
+    overflow: hidden;
+    background: var(--color-surface);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.eco-guide-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+}
+
+.eco-guide-body {
+    flex: 1;
+    padding: 1.25rem 0.75rem;
+}
+
+.eco-guide-card h3 {
+    margin-block: 1rem;
+    line-height: 1.4;
+}
+
+.eco-guide-card ul {
+    padding-left: 1.25rem;
+}
+
+.eco-guide-card li {
+    margin-bottom: 0.75rem;
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+    line-height: 1.7;
+}
+
+.eco-guide-card li::marker {
+    color: var(--color-primary);
+}
+
+.eco-guide-text {
+    justify-content: center;
+    padding: 2rem;
+    background: linear-gradient(
+        145deg,
+        var(--color-surface),
+        var(--color-primary-light)
+    );
+}
+
+.eco-guide-text p {
+    margin-bottom: 1rem;
+    color: var(--color-muted);
+}
+
+.eco-guide-text .btn {
+    align-self: flex-start;
+    margin-top: 1.5rem;
+}
+
+
+/* ==================================================
+   09. SUSTAINABLE HABIT FRAMEWORK
+================================================== */
+
+.eco-framework-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.eco-framework-card {
+    min-width: 0;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-normal);
+}
+
+.eco-framework-card > span {
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 1.5rem;
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    border-radius: 50%;
+    box-shadow: var(--shadow-inset);
+}
+
+.eco-framework-card p {
+    margin-top: 1rem;
+    color: var(--color-muted);
+    font-size: var(--font-sm);
+    line-height: 1.75;
+}
+
+
+/* ==================================================
+   10. FINAL CALL TO ACTION
+================================================== */
+
+.eco-final-cta {
+    position: relative;
+    padding: clamp(2rem, 6vw, 5rem);
+    overflow: hidden;
+    text-align: center;
+    background: var(--color-surface);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-lg);
+}
+
+.eco-final-cta h2 {
+    max-width: 850px;
+    margin: 1rem auto;
+}
+
+.eco-final-cta p {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    color: var(--color-muted);
+}
+
+.eco-final-cta .btn-group {
+    justify-content: center;
+}
+
+
+/* ==================================================
+   11. DESKTOP HOVER INTERACTIONS
+================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .eco-guide-card:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .eco-framework-card:hover,
+    .eco-metric:hover {
+        transform: translateY(-4px);
+    }
+
+    .eco-action-card:not(.is-completed):hover {
+        transform: translateY(-3px);
+    }
+
+}
+
+
+/* ==================================================
+   12. RESPONSIVE DESIGN
+================================================== */
+
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1100px) {
+
+    .eco-actions-grid,
+    .eco-guide-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .eco-framework-grid,
+    .eco-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* TABLET PORTRAIT */
+
+@media (max-width: 900px) {
+
+    .ecosteps-hero-shell {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .ecosteps-hero-content {
+        text-align: center;
+    }
+
+    .ecosteps-hero-content p {
+        margin-inline: auto;
+    }
+
+    .ecosteps-hero-content .btn-group,
+    .eco-hero-principles {
+        justify-content: center;
+    }
+
+    .eco-hero-visual {
+        max-width: 650px;
+        margin-inline: auto;
+    }
+
+}
+
+
+/* MOBILE DEVICES */
+
+@media (max-width: 768px) {
+
+    .eco-actions-grid,
+    .eco-guide-grid,
+    .eco-toolbar {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .eco-floating-card {
+        position: static;
+        max-width: none;
+        margin-top: 1.5rem;
+        text-align: center;
+        animation: none;
+    }
+
+    .eco-tracker-shell {
+        border-radius: var(--radius-lg);
+    }
+
+    .eco-guide-grid {
+        gap: 1.5rem;
+    }
+
+}
+
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 480px) {
+
+    .ecosteps-hero-shell {
+        padding: 1.25rem;
+        border-radius: var(--radius-lg);
+    }
+
+    .eco-hero-image {
+        padding: 8px;
+    }
+
+    .eco-metrics {
+        gap: 0.8rem;
+    }
+
+    .eco-metric {
+        min-height: 125px;
+        padding: 12px 8px;
+    }
+
+    .eco-metric span {
+        font-size: 0.75rem;
+    }
+
+    .eco-framework-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .eco-tracker-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .eco-action-card {
+        padding: 1rem;
+    }
+
+    .eco-progress-heading h3 {
+        font-size: 1rem;
+    }
+
+    .eco-guide-text {
+        padding: 1.5rem;
+    }
+
+    .eco-guide-text .btn {
+        align-self: stretch;
+    }
+
+}
+
+
+/* EXTRA SMALL MOBILE DEVICES */
+
+@media (max-width: 360px) {
+
+    .eco-metrics {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .eco-hero-principles {
+        flex-direction: column;
+    }
+
+    .eco-progress-heading {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ==================================================
+   13. ACCESSIBILITY — REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .eco-floating-card {
+        animation: none;
+    }
+
+    .eco-progress-fill,
+    .eco-action-card,
+    .eco-guide-card,
+    .eco-framework-card,
+    .eco-metric,
+    .eco-reset-button {
+        transition: none;
+    }
+
+    .eco-action-card:hover,
+    .eco-guide-card:hover,
+    .eco-framework-card:hover,
+    .eco-metric:hover {
+        transform: none;
+    }
+
+}

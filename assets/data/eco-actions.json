@@ -1,0 +1,146 @@
+[
+    {
+        "id": "shopping-01",
+        "category": "shopping",
+        "title": "Carry a reusable shopping bag",
+        "description": "Use an existing reusable bag instead of accepting a disposable bag.",
+        "benefit": "Reduces unnecessary packaging waste.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "shopping-02",
+        "category": "shopping",
+        "title": "Choose products with less packaging",
+        "description": "Compare packaging when purchasing everyday products.",
+        "benefit": "Reduces unnecessary material consumption.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "shopping-03",
+        "category": "shopping",
+        "title": "Buy only what you need",
+        "description": "Prepare a shopping list and avoid unnecessary purchases.",
+        "benefit": "Supports responsible consumption.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "waste-01",
+        "category": "waste",
+        "title": "Separate household waste",
+        "description": "Follow local guidelines for separating ordinary household waste.",
+        "benefit": "Supports recycling and material recovery.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "waste-02",
+        "category": "waste",
+        "title": "Use a reusable water bottle",
+        "description": "Refill a clean reusable bottle with safe drinking water.",
+        "benefit": "Reduces unnecessary disposable bottle use.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "waste-03",
+        "category": "waste",
+        "title": "Reuse an existing item",
+        "description": "Find a safe new purpose for an item before replacing it.",
+        "benefit": "Extends product life and prevents waste.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "water-01",
+        "category": "water",
+        "title": "Turn off unused taps",
+        "description": "Avoid leaving water running while brushing your teeth.",
+        "benefit": "Prevents unnecessary water consumption.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "water-02",
+        "category": "water",
+        "title": "Report leaking taps",
+        "description": "Inform a responsible household member or maintenance professional about leaks.",
+        "benefit": "Helps prevent avoidable water loss.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "water-03",
+        "category": "water",
+        "title": "Avoid unnecessary water use",
+        "description": "Use water carefully during ordinary household activities.",
+        "benefit": "Supports freshwater conservation.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "energy-01",
+        "category": "energy",
+        "title": "Switch off unused lights",
+        "description": "Turn off lights when leaving an unoccupied room.",
+        "benefit": "Reduces unnecessary electricity consumption.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "energy-02",
+        "category": "energy",
+        "title": "Make use of natural daylight",
+        "description": "Use available daylight when it provides adequate lighting.",
+        "benefit": "Reduces dependence on artificial lighting.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "energy-03",
+        "category": "energy",
+        "title": "Enable device power-saving settings",
+        "description": "Use built-in energy-saving settings on supported electronic devices.",
+        "benefit": "Helps reduce avoidable device energy consumption.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "transport-01",
+        "category": "transport",
+        "title": "Choose a lower-impact journey",
+        "description": "Consider safe walking or suitable public transport when practical.",
+        "benefit": "Can reduce transport-related emissions.",
+        "difficulty": "Moderate"
+    },
+    {
+        "id": "transport-02",
+        "category": "transport",
+        "title": "Combine planned errands",
+        "description": "Organize nearby errands into fewer journeys when convenient.",
+        "benefit": "Can reduce unnecessary travel.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "transport-03",
+        "category": "transport",
+        "title": "Explore public transport options",
+        "description": "Learn about available bus and other public transport services.",
+        "benefit": "Encourages informed transportation choices.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "food-01",
+        "category": "food",
+        "title": "Plan meals before shopping",
+        "description": "Check available ingredients before purchasing additional groceries.",
+        "benefit": "Helps prevent avoidable food waste.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "food-02",
+        "category": "food",
+        "title": "Store food appropriately",
+        "description": "Follow recommended food storage and safety instructions.",
+        "benefit": "Helps prevent premature food spoilage.",
+        "difficulty": "Easy"
+    },
+    {
+        "id": "food-03",
+        "category": "food",
+        "title": "Check existing groceries",
+        "description": "Review available food and expiry information before purchasing more.",
+        "benefit": "Supports responsible food consumption.",
+        "difficulty": "Easy"
+    }
+]

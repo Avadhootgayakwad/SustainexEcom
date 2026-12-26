@@ -1,0 +1,326 @@
+[
+    {
+        "id": "LAB-001",
+        "title": "Plant-Based Biodegradable Packaging",
+        "category": "packaging",
+        "summary": "Packaging developed using renewable biological materials such as starch, cellulose and plant-derived polymers.",
+        "principle": "Biological materials can be processed into packaging structures with properties suitable for selected commercial applications.",
+        "benefits": [
+            "Potential reduction in fossil-based material consumption",
+            "Use of renewable feedstocks",
+            "Alternative packaging disposal pathways"
+        ],
+        "limitations": [
+            "Biodegradation depends on environmental conditions",
+            "Some materials require industrial composting",
+            "Agricultural feedstocks require land and resources"
+        ],
+        "applications": [
+            "Food packaging",
+            "Retail containers",
+            "Protective packaging"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/biodegradable-packaging.webp",
+        "source": "European Environment Agency",
+        "sourceUrl": "https://www.eea.europa.eu/"
+    },
+    {
+        "id": "LAB-002",
+        "title": "Cellulose-Based Packaging Materials",
+        "category": "packaging",
+        "summary": "Packaging materials manufactured from cellulose fibres obtained from wood, agricultural residues and other plant sources.",
+        "principle": "Cellulose fibres form interconnected structures that can be engineered for mechanical strength and packaging performance.",
+        "benefits": [
+            "Renewable material potential",
+            "Compatibility with selected recycling systems",
+            "Potential replacement of some plastic packaging"
+        ],
+        "limitations": [
+            "Moisture sensitivity",
+            "Coatings may affect recyclability",
+            "Environmental performance depends on sourcing"
+        ],
+        "applications": [
+            "Paper packaging",
+            "Moulded fibre containers",
+            "Protective inserts"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/biodegradable-packaging.webp",
+        "source": "Food and Agriculture Organization",
+        "sourceUrl": "https://www.fao.org/"
+    },
+    {
+        "id": "LAB-003",
+        "title": "Mycelium-Based Sustainable Materials",
+        "category": "biomaterials",
+        "summary": "Composite materials produced using fungal mycelium and suitable organic substrates.",
+        "principle": "Mycelium grows through organic substrates and forms interconnected biological networks that bind material particles together.",
+        "benefits": [
+            "Potential utilization of agricultural residues",
+            "Alternative protective packaging materials",
+            "Potential biodegradability under suitable conditions"
+        ],
+        "limitations": [
+            "Moisture resistance challenges",
+            "Variability in material properties",
+            "Production scaling requirements"
+        ],
+        "applications": [
+            "Protective packaging",
+            "Interior design materials",
+            "Non-structural insulation research"
+        ],
+        "maturity": "Early commercial",
+        "evidence": "Emerging research",
+        "image": "assets/images/ecolabs/mycelium-material.webp",
+        "source": "USDA Agricultural Research Service",
+        "sourceUrl": "https://www.ars.usda.gov/"
+    },
+    {
+        "id": "LAB-004",
+        "title": "Algae-Derived Bioplastics",
+        "category": "biomaterials",
+        "summary": "Research into polymer materials incorporating compounds or biomass obtained from algae.",
+        "principle": "Algal biomass contains biological compounds that may be extracted or blended into polymer formulations.",
+        "benefits": [
+            "Alternative biological feedstocks",
+            "Potential reduction in fossil-derived inputs",
+            "Opportunities for integrated biomass utilization"
+        ],
+        "limitations": [
+            "Extraction and processing costs",
+            "Material durability challenges",
+            "Limited large-scale commercial adoption"
+        ],
+        "applications": [
+            "Experimental packaging",
+            "Biopolymer composites",
+            "Material science research"
+        ],
+        "maturity": "Research and development",
+        "evidence": "Emerging research",
+        "image": "assets/images/ecolabs/algae-bioplastic.webp",
+        "source": "US Department of Energy",
+        "sourceUrl": "https://www.energy.gov/"
+    },
+    {
+        "id": "LAB-005",
+        "title": "Solar Photovoltaic Technology",
+        "category": "energy",
+        "summary": "Electricity generation using semiconductor devices that convert sunlight into electrical energy.",
+        "principle": "The photovoltaic effect generates electrical charge carriers when suitable semiconductor materials absorb light.",
+        "benefits": [
+            "Low operational greenhouse gas emissions",
+            "Renewable electricity generation",
+            "Potential for distributed energy systems"
+        ],
+        "limitations": [
+            "Variable electricity generation",
+            "Manufacturing and material requirements",
+            "End-of-life recycling challenges"
+        ],
+        "applications": [
+            "Residential electricity",
+            "Commercial buildings",
+            "Utility-scale renewable energy"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/renewable-energy.webp",
+        "source": "International Renewable Energy Agency",
+        "sourceUrl": "https://www.irena.org/"
+    },
+    {
+        "id": "LAB-006",
+        "title": "Wind Energy Conversion Systems",
+        "category": "energy",
+        "summary": "Renewable electricity generation through the conversion of wind energy into mechanical and electrical energy.",
+        "principle": "Aerodynamic forces rotate turbine blades, transferring mechanical energy to an electrical generator.",
+        "benefits": [
+            "Renewable electricity production",
+            "Low operational carbon emissions",
+            "Reduced dependence on fossil electricity generation"
+        ],
+        "limitations": [
+            "Variable wind availability",
+            "Site-specific environmental impacts",
+            "Infrastructure and maintenance requirements"
+        ],
+        "applications": [
+            "Onshore wind farms",
+            "Offshore wind farms",
+            "Regional electricity networks"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/renewable-energy.webp",
+        "source": "International Energy Agency",
+        "sourceUrl": "https://www.iea.org/"
+    },
+    {
+        "id": "LAB-007",
+        "title": "Membrane-Based Water Treatment",
+        "category": "water",
+        "summary": "Water treatment technologies that use selective membranes to separate contaminants from water.",
+        "principle": "Membrane separation uses physical and chemical selectivity to retain particular particles or dissolved substances.",
+        "benefits": [
+            "Effective removal of selected contaminants",
+            "Potential water reuse opportunities",
+            "Compact treatment system designs"
+        ],
+        "limitations": [
+            "Membrane fouling",
+            "Energy and maintenance requirements",
+            "Management of concentrated waste streams"
+        ],
+        "applications": [
+            "Municipal water treatment",
+            "Industrial wastewater treatment",
+            "Desalination systems"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/water-purification.webp",
+        "source": "United States Environmental Protection Agency",
+        "sourceUrl": "https://www.epa.gov/"
+    },
+    {
+        "id": "LAB-008",
+        "title": "Constructed Wetland Treatment Systems",
+        "category": "water",
+        "summary": "Engineered ecosystems that use vegetation, substrates and microorganisms to support wastewater treatment.",
+        "principle": "Physical filtration, biological activity and chemical processes contribute to contaminant removal.",
+        "benefits": [
+            "Potentially low operational energy demand",
+            "Nature-based wastewater treatment",
+            "Potential habitat and biodiversity benefits"
+        ],
+        "limitations": [
+            "Land requirements",
+            "Climate-dependent performance",
+            "Monitoring and maintenance requirements"
+        ],
+        "applications": [
+            "Decentralized wastewater treatment",
+            "Stormwater management",
+            "Selected industrial effluent treatment"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/water-purification.webp",
+        "source": "United States Environmental Protection Agency",
+        "sourceUrl": "https://www.epa.gov/"
+    },
+    {
+        "id": "LAB-009",
+        "title": "Recycled Textile Manufacturing",
+        "category": "circular",
+        "summary": "Manufacturing processes that recover textile materials and convert them into usable fibres or new products.",
+        "principle": "Mechanical or chemical recycling processes recover material value from selected textile waste streams.",
+        "benefits": [
+            "Potential reduction in virgin material demand",
+            "Textile waste diversion",
+            "Support for circular manufacturing"
+        ],
+        "limitations": [
+            "Mixed-fibre separation challenges",
+            "Potential fibre quality degradation",
+            "Collection and processing requirements"
+        ],
+        "applications": [
+            "Recycled clothing",
+            "Industrial textiles",
+            "Insulation products"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/recycled-textiles.webp",
+        "source": "United Nations Environment Programme",
+        "sourceUrl": "https://www.unep.org/"
+    },
+    {
+        "id": "LAB-010",
+        "title": "Closed-Loop Textile Recycling",
+        "category": "circular",
+        "summary": "Textile recycling systems designed to recover materials for reuse in comparable textile products.",
+        "principle": "Material recovery and fibre regeneration aim to maintain resources within repeated manufacturing cycles.",
+        "benefits": [
+            "Potential reduction in virgin fibre consumption",
+            "Improved material circularity",
+            "Opportunities for textile waste recovery"
+        ],
+        "limitations": [
+            "Complex fibre blends",
+            "Chemical and energy requirements",
+            "Limited infrastructure for some processes"
+        ],
+        "applications": [
+            "Fibre-to-fibre recycling",
+            "Circular fashion systems",
+            "Industrial material recovery"
+        ],
+        "maturity": "Early commercial",
+        "evidence": "Emerging research",
+        "image": "assets/images/ecolabs/recycled-textiles.webp",
+        "source": "European Environment Agency",
+        "sourceUrl": "https://www.eea.europa.eu/"
+    },
+    {
+        "id": "LAB-011",
+        "title": "Carbon Capture and Storage",
+        "category": "carbon",
+        "summary": "Technologies designed to capture carbon dioxide from selected emission sources and transport it for long-term geological storage.",
+        "principle": "Separation processes isolate carbon dioxide from gas streams before compression, transport and geological storage.",
+        "benefits": [
+            "Potential reduction in selected industrial emissions",
+            "Applications in difficult-to-decarbonize industries",
+            "Support for industrial emissions management"
+        ],
+        "limitations": [
+            "Additional energy requirements",
+            "High infrastructure costs",
+            "Long-term storage monitoring requirements"
+        ],
+        "applications": [
+            "Cement manufacturing",
+            "Industrial processing",
+            "Selected large emission sources"
+        ],
+        "maturity": "Commercial",
+        "evidence": "Established research",
+        "image": "assets/images/ecolabs/carbon-capture.webp",
+        "source": "International Energy Agency",
+        "sourceUrl": "https://www.iea.org/"
+    },
+    {
+        "id": "LAB-012",
+        "title": "Direct Air Carbon Capture",
+        "category": "carbon",
+        "summary": "Technology that separates carbon dioxide directly from ambient air using specialized capture systems.",
+        "principle": "Chemical sorbents or solvents selectively bind atmospheric carbon dioxide for subsequent recovery.",
+        "benefits": [
+            "Potential atmospheric carbon dioxide removal",
+            "Complementary carbon management pathway",
+            "Potential integration with permanent storage"
+        ],
+        "limitations": [
+            "High energy demand",
+            "Significant operating costs",
+            "Limited current deployment scale"
+        ],
+        "applications": [
+            "Carbon dioxide removal",
+            "Geological carbon storage",
+            "Carbon utilization research"
+        ],
+        "maturity": "Early commercial",
+        "evidence": "Emerging research",
+        "image": "assets/images/ecolabs/carbon-capture.webp",
+        "source": "International Energy Agency",
+        "sourceUrl": "https://www.iea.org/"
+    }
+]

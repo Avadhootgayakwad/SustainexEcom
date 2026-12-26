@@ -1,0 +1,126 @@
+/* ==================================================
+   SUSTAINEXECOM NEUMORPHISM DESIGN SYSTEM
+================================================== */
+
+/* Small raised surface */
+
+.neu-sm {
+    background: var(--color-surface);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Medium raised surface */
+
+.neu-md {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+/* Large raised surface */
+
+.neu-lg {
+    background: var(--color-surface);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Recessed surface */
+
+.neu-inset {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-inset);
+}
+
+/* Flat surface */
+
+.neu-flat {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+}
+
+/* Interactive card */
+
+.neu-interactive {
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+@media (hover: hover) {
+
+    .neu-interactive:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+}
+
+/* Circular icon container */
+
+.neu-icon {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--color-surface);
+    color: var(--color-primary);
+
+    border-radius: 50%;
+    box-shadow: var(--shadow-sm);
+}
+
+.neu-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+/* Neumorphic image frame */
+
+.neu-image {
+    padding: 12px;
+    background: var(--color-surface);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.neu-image img {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    object-fit: cover;
+}
+
+/* Recessed image frame */
+
+.neu-image-inset {
+    padding: 12px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-inset);
+}
+
+.neu-image-inset img {
+    width: 100%;
+    border-radius: var(--radius-lg);
+}
+
+/* Divider */
+
+.neu-divider {
+    height: 3px;
+    border: none;
+    background: var(--color-surface);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-inset);
+}
+
+/* Active state */
+
+.neu-active {
+    box-shadow: var(--shadow-pressed);
+    color: var(--color-primary);
+}

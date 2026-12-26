@@ -1,0 +1,116 @@
+[
+    {
+        "id": "indore-waste",
+        "title": "Indore: Modern Municipal Waste Management",
+        "location": "India",
+        "category": "Waste Management",
+        "image": "assets/images/case-studies/indore-waste.webp",
+        "challenge": "Managing urban waste collection while improving service efficiency and reducing environmental impacts.",
+        "solution": "Municipal collection infrastructure, citizen participation, electric collection vehicles and digital monitoring.",
+        "highlight": "100 electric collection vehicles",
+        "highlightLabel": "Reported deployment in core areas, 2026",
+        "outcome": "The city has introduced electric collection vehicles, GPS-based monitoring and solar charging infrastructure.",
+        "lessons": [
+            "Combine public participation with municipal infrastructure.",
+            "Monitor collection services using reliable data.",
+            "Evaluate cleaner transportation alternatives."
+        ],
+        "source": "Press Information Bureau, Government of India",
+        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=2&NoteId=160265&lang=2&reg=48"
+    },
+    {
+        "id": "singapore-newater",
+        "title": "Singapore: NEWater",
+        "location": "Singapore",
+        "category": "Water Conservation",
+        "image": "assets/images/case-studies/singapore-newater.webp",
+        "challenge": "Maintaining a reliable water supply despite limited natural freshwater resources.",
+        "solution": "Advanced treatment of reclaimed water using membrane technologies and ultraviolet disinfection.",
+        "highlight": "2003",
+        "highlightLabel": "Year NEWater was introduced",
+        "outcome": "High-grade reclaimed water supports industrial demand and contributes to national water supply resilience.",
+        "lessons": [
+            "Treat used water as a potential resource.",
+            "Invest in quality monitoring.",
+            "Match reclaimed water quality to its intended use."
+        ],
+        "source": "PUB, Singapore National Water Agency",
+        "url": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory/NEWater"
+    },
+    {
+        "id": "costa-rica-forest",
+        "title": "Costa Rica: Forest Conservation",
+        "location": "Costa Rica",
+        "category": "Biodiversity",
+        "image": "assets/images/case-studies/costa-rica-forest.webp",
+        "challenge": "Protecting forests and biodiversity while supporting local livelihoods.",
+        "solution": "Payment for Environmental Services programmes reward eligible conservation activities.",
+        "highlight": "PES",
+        "highlightLabel": "Payment for Environmental Services",
+        "outcome": "Conservation incentives have contributed to forest recovery and support for participating communities.",
+        "lessons": [
+            "Recognize the economic value of ecosystem services.",
+            "Include local communities in conservation.",
+            "Connect environmental funding with measurable outcomes."
+        ],
+        "source": "World Bank",
+        "url": "https://www.worldbank.org/en/news/feature/2025/03/21/proteger-bosques-fortalecer-comunidades-costa-rica"
+    },
+    {
+        "id": "germany-deposit",
+        "title": "Germany: Beverage Packaging Return System",
+        "location": "Germany",
+        "category": "Circular Economy",
+        "image": "assets/images/case-studies/germany-deposit.webp",
+        "challenge": "Recovering used beverage packaging and reducing material loss.",
+        "solution": "Deposit-return mechanisms encourage consumers to return eligible beverage containers.",
+        "highlight": "EUR 0.25",
+        "highlightLabel": "Minimum deposit for covered single-use beverage packaging",
+        "outcome": "Returned containers provide relatively clean material streams for recycling. Deposit systems alone do not guarantee increased reuse.",
+        "lessons": [
+            "Make product returns convenient.",
+            "Use incentives to encourage participation.",
+            "Distinguish recycling from reusable packaging systems."
+        ],
+        "source": "German Environment Agency",
+        "url": "https://www.umweltbundesamt.de/themen/ausweitung-der-pfandpflicht-ab-dem-1-januar-2024-0"
+    },
+    {
+        "id": "montreal-protocol",
+        "title": "Global Cooperation: Ozone Layer Protection",
+        "location": "Global",
+        "category": "Atmospheric Protection",
+        "image": "assets/images/case-studies/montreal-protocol.webp",
+        "challenge": "Atmospheric ozone depletion caused by specified industrial substances.",
+        "solution": "International agreements, coordinated phase-out schedules and technological alternatives.",
+        "highlight": "99%",
+        "highlightLabel": "Global phase-out of ozone-depleting substances reported by UNEP",
+        "outcome": "Scientific assessments show evidence of ozone recovery, although recovery varies by region and atmospheric conditions.",
+        "lessons": [
+            "Use scientific evidence to guide environmental policy.",
+            "Coordinate international action.",
+            "Monitor long-term environmental recovery."
+        ],
+        "source": "UNEP Ozone Secretariat",
+        "url": "https://ozone.unep.org/facts-and-figures-ozone-protection"
+    },
+    {
+        "id": "kalundborg-symbiosis",
+        "title": "Kalundborg: Industrial Symbiosis",
+        "location": "Denmark",
+        "category": "Circular Economy",
+        "image": "assets/images/case-studies/kalundborg-symbiosis.webp",
+        "challenge": "Reducing resource consumption and waste across industrial operations.",
+        "solution": "Participating organizations cooperate through exchanges of resources, energy and industrial by-products.",
+        "highlight": "Resource Sharing",
+        "highlightLabel": "Industrial symbiosis model",
+        "outcome": "The initiative demonstrates how industrial networks can create opportunities for resource efficiency.",
+        "lessons": [
+            "Identify useful material and energy exchanges.",
+            "Build partnerships across organizations.",
+            "Measure environmental benefits before making impact claims."
+        ],
+        "source": "Kalundborg Symbiosis",
+        "url": "https://www.symbiosis.dk/en/"
+    }
+]

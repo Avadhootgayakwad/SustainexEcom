@@ -1,0 +1,170 @@
+[
+    {
+        "id": "plastic-reduction",
+        "title": "Plastic Waste Reduction",
+        "category": "waste",
+        "categoryLabel": "Waste Management",
+        "image": "assets/images/projects/plastic-reduction.webp",
+        "imageAlt": "Plastic waste collection and recycling",
+        "description": "A proposed initiative to reduce unnecessary single-use plastic consumption through responsible purchasing and waste segregation.",
+        "objective": "Reduce avoidable plastic waste and improve material recovery.",
+        "status": "Proposed Model",
+        "methods": [
+            "Conduct a plastic consumption audit",
+            "Identify unnecessary single-use products",
+            "Introduce reusable alternatives",
+            "Monitor plastic waste generation"
+        ],
+        "indicators": [
+            "Plastic waste generated in kilograms",
+            "Reusable product adoption",
+            "Waste segregation rate"
+        ],
+        "benefits": [
+            "Reduced unnecessary plastic consumption",
+            "Improved waste segregation",
+            "Greater environmental awareness"
+        ],
+        "sdgs": [11, 12, 14]
+    },
+    {
+        "id": "rainwater-conservation",
+        "title": "Rainwater Conservation",
+        "category": "water",
+        "categoryLabel": "Water Conservation",
+        "image": "assets/images/projects/rainwater-conservation.webp",
+        "imageAlt": "Rainwater collection and conservation infrastructure",
+        "description": "A proposed water management initiative exploring responsible rainwater collection and efficient resource utilization.",
+        "objective": "Improve water conservation and reduce unnecessary freshwater consumption.",
+        "status": "Proposed Model",
+        "methods": [
+            "Assess existing water consumption",
+            "Evaluate rainwater collection potential",
+            "Consult qualified installation professionals",
+            "Monitor water usage and conservation"
+        ],
+        "indicators": [
+            "Water consumption in litres",
+            "Rainwater collected",
+            "Freshwater demand"
+        ],
+        "benefits": [
+            "Improved water resource management",
+            "Reduced freshwater demand where feasible",
+            "Increased conservation awareness"
+        ],
+        "sdgs": [6, 11, 13]
+    },
+    {
+        "id": "renewable-energy",
+        "title": "Renewable Energy Transition",
+        "category": "energy",
+        "categoryLabel": "Clean Energy",
+        "image": "assets/images/projects/renewable-energy.webp",
+        "imageAlt": "Solar panels generating renewable electricity",
+        "description": "An environmental project model examining energy efficiency and the potential adoption of renewable electricity.",
+        "objective": "Reduce avoidable electricity consumption and evaluate renewable energy opportunities.",
+        "status": "Proposed Model",
+        "methods": [
+            "Review electricity consumption",
+            "Identify energy efficiency opportunities",
+            "Evaluate renewable energy feasibility",
+            "Track electricity usage over time"
+        ],
+        "indicators": [
+            "Electricity consumption in kWh",
+            "Renewable electricity share",
+            "Estimated greenhouse gas emissions"
+        ],
+        "benefits": [
+            "Improved energy efficiency",
+            "Potential reduction in emissions",
+            "Greater clean energy awareness"
+        ],
+        "sdgs": [7, 9, 13]
+    },
+    {
+        "id": "urban-green",
+        "title": "Urban Green Spaces",
+        "category": "biodiversity",
+        "categoryLabel": "Biodiversity",
+        "image": "assets/images/projects/urban-green.webp",
+        "imageAlt": "Urban park with trees and green vegetation",
+        "description": "A proposed initiative to support urban biodiversity through suitable native vegetation and responsible green space management.",
+        "objective": "Improve urban habitat quality and encourage biodiversity conservation.",
+        "status": "Proposed Model",
+        "methods": [
+            "Assess existing green spaces",
+            "Identify suitable native plant species",
+            "Plan responsible habitat restoration",
+            "Monitor plant survival and maintenance"
+        ],
+        "indicators": [
+            "Green space coverage",
+            "Native plant diversity",
+            "Plant survival rate"
+        ],
+        "benefits": [
+            "Improved habitat availability",
+            "Potential local cooling benefits",
+            "Enhanced environmental awareness"
+        ],
+        "sdgs": [11, 13, 15]
+    },
+    {
+        "id": "sustainable-retail",
+        "title": "Sustainable Retail Transformation",
+        "category": "retail",
+        "categoryLabel": "Sustainable Retail",
+        "image": "assets/images/projects/sustainable-retail.webp",
+        "imageAlt": "Retail store offering reusable and minimally packaged products",
+        "description": "A retail improvement model focused on responsible sourcing, durable products and reducing unnecessary packaging.",
+        "objective": "Encourage environmentally responsible retail and consumption practices.",
+        "status": "Proposed Model",
+        "methods": [
+            "Evaluate product and packaging materials",
+            "Identify responsible sourcing opportunities",
+            "Promote durable and repairable products",
+            "Monitor packaging waste"
+        ],
+        "indicators": [
+            "Packaging waste generated",
+            "Reusable packaging adoption",
+            "Products meeting sourcing criteria"
+        ],
+        "benefits": [
+            "Reduced unnecessary packaging",
+            "Improved purchasing awareness",
+            "Potential resource conservation"
+        ],
+        "sdgs": [8, 12, 13]
+    },
+    {
+        "id": "circular-waste",
+        "title": "Circular Waste Management",
+        "category": "waste",
+        "categoryLabel": "Waste Management",
+        "image": "assets/images/projects/circular-waste.webp",
+        "imageAlt": "Segregated materials prepared for responsible recycling",
+        "description": "A proposed circular economy initiative focused on waste prevention, reuse and responsible material recovery.",
+        "objective": "Keep suitable materials in use and reduce avoidable disposal.",
+        "status": "Proposed Model",
+        "methods": [
+            "Conduct a waste composition assessment",
+            "Introduce appropriate waste segregation",
+            "Identify reuse and repair opportunities",
+            "Partner with authorized recycling services"
+        ],
+        "indicators": [
+            "Total waste generated",
+            "Material recovery rate",
+            "Waste sent for disposal"
+        ],
+        "benefits": [
+            "Improved material recovery",
+            "Reduced avoidable waste",
+            "Support for circular economy practices"
+        ],
+        "sdgs": [9, 11, 12]
+    }
+]

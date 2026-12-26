@@ -1,0 +1,112 @@
+/* ==================================================
+   SUSTAINEXECOM
+   GLOBAL DESIGN TOKENS
+================================================== */
+
+:root {
+
+    /* Brand colours */
+    --color-primary: #245c45;
+    --color-primary-light: #d3e5d7;
+    --color-primary-dark: #173d2d;
+
+    --color-secondary: #52796f;
+    --color-accent: #a8c69f;
+
+    /* Background colours */
+    --color-bg: #e4ebe3;
+    --color-surface: #e4ebe3;
+    --color-surface-light: #f5faf4;
+
+    /* Text colours */
+    --color-heading: #173d2d;
+    --color-text: #34483e;
+    --color-muted: #52665b;
+    --color-white: #ffffff;
+
+    /* Status colours */
+    --color-success: #246b43;
+    --color-warning: #805b12;
+    --color-danger: #a83232;
+    --color-info: #315f85;
+
+    /* Neumorphic shadow colours */
+    --shadow-light: #ffffff;
+    --shadow-dark: #b9c5b8;
+
+    /* Raised shadows */
+    --shadow-sm:
+        4px 4px 9px var(--shadow-dark),
+        -4px -4px 9px var(--shadow-light);
+
+    --shadow-md:
+        8px 8px 18px var(--shadow-dark),
+        -8px -8px 18px var(--shadow-light);
+
+    --shadow-lg:
+        14px 14px 30px var(--shadow-dark),
+        -14px -14px 30px var(--shadow-light);
+
+    /* Recessed shadows */
+    --shadow-inset:
+        inset 5px 5px 10px var(--shadow-dark),
+        inset -5px -5px 10px var(--shadow-light);
+
+    --shadow-pressed:
+        inset 3px 3px 7px var(--shadow-dark),
+        inset -3px -3px 7px var(--shadow-light);
+
+    /* Typography */
+    --font-primary: "Inter", system-ui, sans-serif;
+    --font-heading: "Manrope", system-ui, sans-serif;
+
+    --font-xs: 0.75rem;
+    --font-sm: 0.875rem;
+    --font-base: 1rem;
+    --font-md: 1.125rem;
+    --font-lg: 1.25rem;
+    --font-xl: 1.5rem;
+
+    --font-h1: clamp(2.2rem, 5vw, 4.8rem);
+    --font-h2: clamp(1.8rem, 3.5vw, 3rem);
+    --font-h3: clamp(1.25rem, 2vw, 1.75rem);
+
+    /* Spacing */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-20: 5rem;
+    --space-24: 6rem;
+
+    /* Border radius */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+    --radius-xl: 32px;
+    --radius-2xl: 40px;
+    --radius-full: 999px;
+
+    /* Layout */
+    --container-width: 1280px;
+    --container-padding: clamp(1rem, 4vw, 2rem);
+    --section-spacing: clamp(3rem, 7vw, 6rem);
+    --navbar-height: 80px;
+
+    /* Animation */
+    --transition-fast: 150ms ease;
+    --transition-normal: 300ms ease;
+    --transition-slow: 500ms ease;
+
+    /* Layer management */
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-overlay: 500;
+    --z-modal: 1000;
+}

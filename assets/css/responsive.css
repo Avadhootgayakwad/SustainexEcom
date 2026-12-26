@@ -1,0 +1,124 @@
+/* ==================================================
+   GLOBAL RESPONSIVE DESIGN
+================================================== */
+
+/* Large tablets and small laptops */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --navbar-height: 72px;
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Tablets and mobile devices */
+
+@media (max-width: 768px) {
+
+    :root {
+
+        --navbar-height: 64px;
+
+        --shadow-sm:
+            3px 3px 7px var(--shadow-dark),
+            -3px -3px 7px var(--shadow-light);
+
+        --shadow-md:
+            5px 5px 12px var(--shadow-dark),
+            -5px -5px 12px var(--shadow-light);
+
+        --shadow-lg:
+            8px 8px 18px var(--shadow-dark),
+            -8px -8px 18px var(--shadow-light);
+    }
+
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-6);
+    }
+
+    .section-header {
+        margin-bottom: var(--space-8);
+    }
+
+    .section-header p {
+        font-size: var(--font-base);
+    }
+
+    .neu-icon {
+        width: 56px;
+        height: 56px;
+    }
+
+    .flex-between {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        border-radius: var(--radius-lg);
+    }
+
+}
+
+/* Small mobile devices */
+
+@media (max-width: 480px) {
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .btn-group .btn {
+        width: 100%;
+    }
+
+    .btn {
+        padding: 13px 20px;
+    }
+
+    .card {
+        padding: var(--space-5);
+    }
+
+    .stat-card {
+        padding: var(--space-6);
+    }
+
+    .neu-image,
+    .neu-image-inset {
+        padding: 8px;
+    }
+
+}
+
+/* Touchscreen devices */
+
+@media (pointer: coarse) {
+
+    .btn,
+    .form-control {
+        min-height: 48px;
+    }
+
+}
+
+/* Large desktop screens */
+
+@media (min-width: 1600px) {
+
+    :root {
+        --container-width: 1440px;
+    }
+
+}

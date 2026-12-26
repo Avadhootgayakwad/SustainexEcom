@@ -1,0 +1,106 @@
+{
+    "metadata": {
+        "title": "SustainexEcom Environmental Impact Dataset",
+        "year": 2025,
+        "type": "Simulated educational dataset",
+        "description": "Illustrative environmental performance data created to demonstrate sustainability analytics. These values do not represent measured environmental outcomes."
+    },
+    "months": [
+        "Jan", "Feb", "Mar", "Apr",
+        "May", "Jun", "Jul", "Aug",
+        "Sep", "Oct", "Nov", "Dec"
+    ],
+    "metrics": [
+        {
+            "id": "plastic",
+            "label": "Plastic Waste",
+            "unit": "kg",
+            "direction": "lower",
+            "baseline": 500,
+            "target": 250,
+            "values": [
+                500, 480, 465, 440,
+                410, 390, 365, 345,
+                320, 295, 280, 260
+            ]
+        },
+        {
+            "id": "water",
+            "label": "Water Consumption",
+            "unit": "L",
+            "direction": "lower",
+            "baseline": 12000,
+            "target": 8000,
+            "values": [
+                12000, 11700, 11400, 11000,
+                10500, 10100, 9800, 9400,
+                9000, 8700, 8400, 8100
+            ]
+        },
+        {
+            "id": "energy",
+            "label": "Electricity Consumption",
+            "unit": "kWh",
+            "direction": "lower",
+            "baseline": 1500,
+            "target": 1000,
+            "values": [
+                1500, 1460, 1410, 1370,
+                1320, 1280, 1230, 1190,
+                1140, 1100, 1060, 1020
+            ]
+        },
+        {
+            "id": "recycling",
+            "label": "Recycling Rate",
+            "unit": "%",
+            "direction": "higher",
+            "baseline": 25,
+            "target": 75,
+            "values": [
+                25, 28, 32, 36,
+                40, 45, 49, 54,
+                59, 63, 68, 72
+            ]
+        },
+        {
+            "id": "packaging",
+            "label": "Packaging Waste",
+            "unit": "kg",
+            "direction": "lower",
+            "baseline": 350,
+            "target": 150,
+            "values": [
+                350, 335, 320, 300,
+                285, 265, 245, 230,
+                210, 190, 175, 160
+            ]
+        }
+    ],
+    "wasteComposition": [
+        {
+            "label": "Organic Waste",
+            "value": 35
+        },
+        {
+            "label": "Paper and Cardboard",
+            "value": 25
+        },
+        {
+            "label": "Plastic",
+            "value": 20
+        },
+        {
+            "label": "Glass",
+            "value": 10
+        },
+        {
+            "label": "Metal",
+            "value": 6
+        },
+        {
+            "label": "Other",
+            "value": 4
+        }
+    ]
+}

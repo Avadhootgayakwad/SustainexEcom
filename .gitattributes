@@ -1,0 +1,24 @@
+# Automatically normalize text files
+* text=auto
+
+# Maintain consistent line endings
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+
+# Binary image files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.gif binary
+
+# Font files
+*.woff binary
+*.woff2 binary
+*.ttf binary

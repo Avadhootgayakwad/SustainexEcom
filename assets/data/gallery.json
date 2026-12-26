@@ -1,0 +1,574 @@
+[
+    {
+        "id": "VIS-001",
+        "title": "The Invisible Cost of Air Pollution",
+        "category": "pollution",
+        "image": "assets/images/ecovision/air-pollution.webp",
+        "alt": "Urban or industrial landscape affected by air pollution",
+        "summary": "Air pollution affects human health, ecosystems and environmental quality.",
+        "description": "Industrial activities, transportation, fuel combustion and other emission sources contribute to atmospheric pollution. Improving air quality requires cleaner energy, effective emission controls and sustainable transportation systems.",
+        "impact": "Air pollutants can affect respiratory health, vegetation and atmospheric conditions.",
+        "action": "Choose public transportation or shared travel when practical and support cleaner energy initiatives.",
+        "keywords": [
+            "air pollution",
+            "smog",
+            "emissions",
+            "industry",
+            "air quality"
+        ],
+        "sdgs": [
+            3,
+            11,
+            13
+        ],
+        "attribution": {
+            "creator": "AI-generated using OpenAI ChatGPT",
+            "sourceUrl": "",
+            "license": "AI-generated conceptual illustration",
+            "licenseUrl": "",
+            "modifications": "AI-generated conceptual illustration; cropped, resized and converted to WebP",
+            "type": "ai-generated",
+            "verificationStatus": "AI-generated - Provider confirmed by project owner"
+        }
+    },
+    {
+        "id": "VIS-002",
+        "title": "Protecting Our Water Resources",
+        "category": "pollution",
+        "image": "assets/images/ecovision/water-pollution.webp",
+        "alt": "Water body affected by environmental waste and pollution",
+        "summary": "Water pollution threatens aquatic ecosystems and access to clean water.",
+        "description": "Plastic waste, untreated wastewater and agricultural runoff can degrade rivers, lakes and coastal environments. Prevention, responsible waste management and effective water treatment help protect these resources.",
+        "impact": "Contaminated water can harm aquatic biodiversity and reduce water quality.",
+        "action": "Avoid littering and dispose of household waste through appropriate collection systems.",
+        "keywords": [
+            "water pollution",
+            "river",
+            "plastic waste",
+            "water quality",
+            "aquatic ecosystems"
+        ],
+        "sdgs": [
+            6,
+            12,
+            14
+        ],
+        "attribution": {
+            "creator": "CNRC",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nrborderborderentrythreecolorsmay05-1-.JPG",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "modifications": "Cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-003",
+        "title": "The Growing Electronic Waste Challenge",
+        "category": "pollution",
+        "image": "assets/images/ecovision/electronic-waste.webp",
+        "alt": "Discarded electronic equipment awaiting responsible waste management",
+        "summary": "Discarded electronics require specialized collection and recycling systems.",
+        "description": "Electronic devices contain valuable materials alongside components that require careful handling. Responsible collection, repair and authorized recycling can reduce waste and recover useful resources.",
+        "impact": "Improper electronic waste management can contribute to environmental contamination and resource loss.",
+        "action": "Extend the useful life of electronic devices and use authorized electronic waste collection services.",
+        "keywords": [
+            "electronic waste",
+            "e-waste",
+            "electronics",
+            "recycling",
+            "resource recovery"
+        ],
+        "sdgs": [
+            3,
+            11,
+            12
+        ],
+        "attribution": {
+            "creator": "AI-generated using OpenAI ChatGPT",
+            "sourceUrl": "",
+            "license": "AI-generated conceptual illustration",
+            "licenseUrl": "",
+            "modifications": "AI-generated conceptual illustration; cropped, resized and converted to WebP",
+            "type": "ai-generated",
+            "verificationStatus": "AI-generated - Provider confirmed by project owner"
+        }
+    },
+    {
+        "id": "VIS-004",
+        "title": "A Changing Frozen World",
+        "category": "climate",
+        "image": "assets/images/ecovision/melting-glaciers.webp",
+        "alt": "Glacial ice within a natural mountain or polar landscape",
+        "summary": "Glacier retreat illustrates important changes in the global climate system.",
+        "description": "Rising temperatures contribute to glacier mass loss in many regions. Changes in glaciers can influence freshwater availability, mountain ecosystems and global sea levels.",
+        "impact": "Glacier loss can affect freshwater resources and contribute to sea-level rise.",
+        "action": "Support energy conservation and learn about climate mitigation and adaptation.",
+        "keywords": [
+            "glacier",
+            "melting ice",
+            "global warming",
+            "climate change",
+            "sea level"
+        ],
+        "sdgs": [
+            6,
+            13,
+            15
+        ],
+        "attribution": {
+            "creator": "Someone35",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melting_glacier_(Skaftafellsj%C3%B6kull).jpg",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "modifications": "Cropped, resized and converted to WebP; additional WebP compression",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-005",
+        "title": "Living with Water Scarcity",
+        "category": "climate",
+        "image": "assets/images/ecovision/drought-impact.webp",
+        "alt": "Dry landscape showing signs of prolonged water shortage",
+        "summary": "Drought can place significant pressure on communities and ecosystems.",
+        "description": "Extended periods of insufficient rainfall can reduce water availability, agricultural productivity and ecosystem resilience. Climate change can intensify drought risk in some regions, alongside other environmental and human factors.",
+        "impact": "Water scarcity can affect agriculture, biodiversity and community livelihoods.",
+        "action": "Reduce unnecessary water consumption and support responsible water management.",
+        "keywords": [
+            "drought",
+            "water scarcity",
+            "dry land",
+            "agriculture",
+            "climate adaptation"
+        ],
+        "sdgs": [
+            2,
+            6,
+            13
+        ],
+        "attribution": {
+            "creator": "AI-generated using OpenAI ChatGPT",
+            "sourceUrl": "",
+            "license": "AI-generated conceptual illustration",
+            "licenseUrl": "",
+            "modifications": "AI-generated conceptual illustration; cropped, resized and converted to WebP",
+            "type": "ai-generated",
+            "verificationStatus": "AI-generated - Provider confirmed by project owner"
+        }
+    },
+    {
+        "id": "VIS-006",
+        "title": "Building Resilience Against Flooding",
+        "category": "climate",
+        "image": "assets/images/ecovision/flood-impact.webp",
+        "alt": "Landscape or urban area affected by flooding",
+        "summary": "Flooding highlights the importance of resilient infrastructure and land management.",
+        "description": "Flood risk is influenced by rainfall, drainage infrastructure, land use and local geography. Climate change can increase the likelihood or intensity of some heavy rainfall events.",
+        "impact": "Flooding can disrupt infrastructure, communities and natural ecosystems.",
+        "action": "Support effective drainage, wetland conservation and community preparedness initiatives.",
+        "keywords": [
+            "flood",
+            "heavy rainfall",
+            "urban resilience",
+            "drainage",
+            "climate adaptation"
+        ],
+        "sdgs": [
+            6,
+            11,
+            13
+        ],
+        "attribution": {
+            "creator": "AI-generated using OpenAI ChatGPT",
+            "sourceUrl": "",
+            "license": "AI-generated conceptual illustration",
+            "licenseUrl": "",
+            "modifications": "AI-generated conceptual illustration; cropped, resized and converted to WebP",
+            "type": "ai-generated",
+            "verificationStatus": "AI-generated - Provider confirmed by project owner"
+        }
+    },
+    {
+        "id": "VIS-007",
+        "title": "Forests: Living Environmental Systems",
+        "category": "biodiversity",
+        "image": "assets/images/ecovision/forest-ecosystem.webp",
+        "alt": "Green forest landscape supporting diverse natural ecosystems",
+        "summary": "Forests support biodiversity, carbon storage and natural water cycles.",
+        "description": "Forest ecosystems provide habitats for numerous species while contributing to soil protection, water regulation and carbon storage. Conservation and responsible forest management help maintain these ecological functions.",
+        "impact": "Healthy forests support biodiversity and contribute to climate regulation.",
+        "action": "Support responsible forestry and reduce unnecessary consumption of forest-derived products.",
+        "keywords": [
+            "forest",
+            "trees",
+            "ecosystem",
+            "carbon storage",
+            "conservation"
+        ],
+        "sdgs": [
+            13,
+            15
+        ],
+        "attribution": {
+            "creator": "Dr. Thomas Liptak",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costa_Rica,_Lim%C3%B3n,_Veragua_Rainforest_(Trichonephila_clavipes).jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "modifications": "Reused from assets/images/case-studies/costa-rica-forest.webp; cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-008",
+        "title": "Protecting Wildlife and Natural Habitats",
+        "category": "biodiversity",
+        "image": "assets/images/ecovision/wildlife-conservation.webp",
+        "alt": "Wildlife within a natural habitat",
+        "summary": "Wildlife conservation helps preserve ecological diversity and ecosystem functions.",
+        "description": "Habitat loss, pollution, illegal wildlife trade and climate change can threaten animal populations. Protected areas, habitat restoration and responsible human activities contribute to conservation.",
+        "impact": "Biodiversity loss can weaken ecosystem resilience and ecological relationships.",
+        "action": "Respect wildlife habitats and support responsible conservation organizations.",
+        "keywords": [
+            "wildlife",
+            "animals",
+            "habitat",
+            "biodiversity",
+            "conservation"
+        ],
+        "sdgs": [
+            13,
+            15
+        ],
+        "attribution": {
+            "creator": "AI-generated using OpenAI ChatGPT",
+            "sourceUrl": "",
+            "license": "AI-generated conceptual illustration",
+            "licenseUrl": "",
+            "modifications": "AI-generated conceptual illustration; cropped, resized and converted to WebP",
+            "type": "ai-generated",
+            "verificationStatus": "AI-generated - Provider confirmed by project owner"
+        }
+    },
+    {
+        "id": "VIS-009",
+        "title": "Life Beneath the Ocean",
+        "category": "biodiversity",
+        "image": "assets/images/ecovision/marine-ecosystem.webp",
+        "alt": "Underwater marine ecosystem supporting aquatic biodiversity",
+        "summary": "Marine ecosystems provide habitats and support essential ecological processes.",
+        "description": "Oceans support diverse organisms and play an important role in the global climate system. Marine pollution, warming waters, acidification and unsustainable resource extraction can threaten these ecosystems.",
+        "impact": "Marine ecosystem degradation can affect biodiversity, fisheries and coastal communities.",
+        "action": "Reduce unnecessary plastic consumption and support responsible marine conservation.",
+        "keywords": [
+            "ocean",
+            "marine life",
+            "coral reef",
+            "aquatic biodiversity",
+            "marine conservation"
+        ],
+        "sdgs": [
+            13,
+            14
+        ],
+        "attribution": {
+            "creator": "Rachel D. Cavanagh, Stefanie Broszeit, Graham M. Pilling, Susie M. Grant, Eugene J. Murphy and Melanie C. Austen",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interacting_components_for_evaluating_marine_ecosystem_services_and_biodiversity.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "modifications": "Cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-010",
+        "title": "Harnessing the Power of Sunlight",
+        "category": "innovation",
+        "image": "assets/images/ecovision/solar-energy.webp",
+        "alt": "Solar photovoltaic panels generating renewable electricity",
+        "summary": "Solar photovoltaic technology converts sunlight into electricity.",
+        "description": "Solar panels use photovoltaic cells to generate electricity from sunlight. Solar energy can reduce dependence on fossil-based electricity generation, although manufacturing, land use and end-of-life management also require consideration.",
+        "impact": "Solar power can contribute to lower-emission electricity systems.",
+        "action": "Learn about energy efficiency and renewable electricity options.",
+        "keywords": [
+            "solar",
+            "photovoltaic",
+            "renewable energy",
+            "electricity",
+            "clean technology"
+        ],
+        "sdgs": [
+            7,
+            9,
+            13
+        ],
+        "attribution": {
+            "creator": "David Shankbone",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Faiman_of_the_Ben-Gurion_National_Solar_Energy_Center.jpg",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "modifications": "Cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-011",
+        "title": "Generating Energy from the Wind",
+        "category": "innovation",
+        "image": "assets/images/ecovision/wind-energy.webp",
+        "alt": "Wind turbines positioned within an open landscape",
+        "summary": "Wind turbines convert the movement of air into useful electrical energy.",
+        "description": "Wind energy is an established renewable electricity technology. Effective deployment requires suitable locations, grid integration, maintenance and consideration of local environmental impacts.",
+        "impact": "Wind power can contribute to reducing electricity generation emissions.",
+        "action": "Explore how renewable energy technologies support cleaner electricity systems.",
+        "keywords": [
+            "wind energy",
+            "turbines",
+            "renewable energy",
+            "electricity",
+            "clean power"
+        ],
+        "sdgs": [
+            7,
+            9,
+            13
+        ],
+        "attribution": {
+            "creator": "Our World in Data",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Global_primary_energy_consumption_by_source_1900_-_2021.png",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "modifications": "Reused from assets/images/ecolabs/renewable-energy.webp; cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-012",
+        "title": "Designing Greener Buildings",
+        "category": "innovation",
+        "image": "assets/images/ecovision/green-architecture.webp",
+        "alt": "Building incorporating vegetation or sustainable architectural features",
+        "summary": "Sustainable architecture considers energy, materials and occupant needs.",
+        "description": "Green building approaches can include efficient lighting, natural ventilation, responsible material selection and water conservation. Actual environmental performance depends on design, construction and building operation.",
+        "impact": "Well-designed buildings can reduce resource consumption and improve environmental performance.",
+        "action": "Encourage energy-efficient lighting, ventilation and responsible building maintenance.",
+        "keywords": [
+            "green architecture",
+            "buildings",
+            "energy efficiency",
+            "urban design",
+            "sustainable construction"
+        ],
+        "sdgs": [
+            7,
+            9,
+            11,
+            13
+        ],
+        "attribution": {
+            "creator": "bobarc",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanging_gardens_of_One_Central_Park,_Sydney.jpg",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+            "modifications": "Cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-013",
+        "title": "Turning Waste into Resources",
+        "category": "circular",
+        "image": "assets/images/ecovision/waste-recycling.webp",
+        "alt": "Recyclable materials organized for collection or processing",
+        "summary": "Recycling helps recover useful materials from selected waste streams.",
+        "description": "Collection, sorting and processing systems can return suitable materials to productive use. Recycling effectiveness depends on contamination levels, material properties and available infrastructure.",
+        "impact": "Effective recycling can reduce waste disposal and demand for selected virgin materials.",
+        "action": "Separate recyclable waste according to local collection requirements.",
+        "keywords": [
+            "recycling",
+            "waste segregation",
+            "circular economy",
+            "resource recovery",
+            "materials"
+        ],
+        "sdgs": [
+            11,
+            12
+        ],
+        "attribution": {
+            "creator": "Nicolas Bouliane",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pfandautomat-edeka-bottle-return-machine.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "modifications": "Reused from assets/images/case-studies/germany-deposit.webp; cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-014",
+        "title": "Choosing Reuse Over Disposal",
+        "category": "circular",
+        "image": "assets/images/ecovision/reusable-products.webp",
+        "alt": "Reusable household or shopping products",
+        "summary": "Repeated product use can reduce the need for disposable alternatives.",
+        "description": "Reusable bags, containers and bottles can help prevent waste when used consistently. Their environmental performance depends on material production, durability, cleaning and the number of uses.",
+        "impact": "Effective reuse can reduce unnecessary material consumption and waste generation.",
+        "action": "Use existing reusable products regularly instead of purchasing unnecessary replacements.",
+        "keywords": [
+            "reuse",
+            "reusable products",
+            "shopping bags",
+            "zero waste",
+            "responsible consumption"
+        ],
+        "sdgs": [
+            12,
+            13
+        ],
+        "attribution": {
+            "creator": "Authors of the study: Ayaka Kamada, Marc Rodriguez-Garcia, Francesco Simone Ruggeri, Yi Shen, Aviad Levin & Tuomas P. J. Knowles",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Optical_appearance_of_self-assembled_films_of_sustainable_packaging_alternative_to_plastic.webp",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "modifications": "Reused from assets/images/ecovision/sustainable-packaging.webp; cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-015",
+        "title": "Rethinking Product Packaging",
+        "category": "circular",
+        "image": "assets/images/ecovision/sustainable-packaging.webp",
+        "alt": "Paper, fibre or other alternative packaging materials",
+        "summary": "Responsible packaging design considers material efficiency and disposal pathways.",
+        "description": "Packaging protects products but also consumes resources. Material reduction, reusable systems and appropriate recyclable or compostable designs can improve environmental performance under suitable conditions.",
+        "impact": "Better packaging design can reduce unnecessary waste and material consumption.",
+        "action": "Choose appropriately packaged products and follow local disposal guidance.",
+        "keywords": [
+            "packaging",
+            "paper",
+            "biomaterials",
+            "recyclability",
+            "sustainable retail"
+        ],
+        "sdgs": [
+            9,
+            12
+        ],
+        "attribution": {
+            "creator": "Authors of the study: Ayaka Kamada, Marc Rodriguez-Garcia, Francesco Simone Ruggeri, Yi Shen, Aviad Levin & Tuomas P. J. Knowles",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Optical_appearance_of_self-assembled_films_of_sustainable_packaging_alternative_to_plastic.webp",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "modifications": "Cropped, resized and converted to WebP",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    },
+    {
+        "id": "VIS-016",
+        "title": "Restoring Green Spaces Together",
+        "category": "action",
+        "image": "assets/images/ecovision/tree-plantation.webp",
+        "alt": "People participating in a tree planting or restoration activity",
+        "summary": "Responsible tree planting can contribute to ecological restoration.",
+        "description": "Successful restoration requires appropriate species, suitable locations and long-term maintenance. Protecting existing ecosystems is also essential alongside new planting initiatives.",
+        "impact": "Well-planned restoration can support habitats, soil protection and carbon storage.",
+        "action": "Participate in supervised local restoration programs that prioritize suitable native species.",
+        "keywords": [
+            "tree plantation",
+            "restoration",
+            "native species",
+            "green spaces",
+            "community action"
+        ],
+        "sdgs": [
+            11,
+            13,
+            15
+        ],
+        "attribution": {
+            "creator": "AI-generated using OpenAI ChatGPT",
+            "sourceUrl": "",
+            "license": "AI-generated conceptual illustration",
+            "licenseUrl": "",
+            "modifications": "AI-generated conceptual illustration; cropped, resized and converted to WebP",
+            "type": "ai-generated",
+            "verificationStatus": "AI-generated - Provider confirmed by project owner"
+        }
+    },
+    {
+        "id": "VIS-017",
+        "title": "Communities Working for Cleaner Environments",
+        "category": "action",
+        "image": "assets/images/ecovision/community-cleanup.webp",
+        "alt": "Volunteers participating in an organized environmental cleanup",
+        "summary": "Community initiatives can improve environmental awareness and local cleanliness.",
+        "description": "Organized cleanup programs can remove litter and encourage responsible waste management. Long-term improvements also require waste prevention, collection infrastructure and public participation.",
+        "impact": "Community action can reduce local litter and strengthen environmental awareness.",
+        "action": "Join safe, supervised cleanup programs and follow organizer safety guidance.",
+        "keywords": [
+            "community",
+            "cleanup",
+            "volunteers",
+            "litter",
+            "environmental awareness"
+        ],
+        "sdgs": [
+            11,
+            12,
+            14
+        ],
+        "attribution": {
+            "creator": "AI-generated using OpenAI ChatGPT",
+            "sourceUrl": "",
+            "license": "AI-generated conceptual illustration",
+            "licenseUrl": "",
+            "modifications": "AI-generated conceptual illustration; cropped, resized and converted to WebP",
+            "type": "ai-generated",
+            "verificationStatus": "AI-generated - Provider confirmed by project owner"
+        }
+    },
+    {
+        "id": "VIS-018",
+        "title": "Growing Greener Urban Communities",
+        "category": "action",
+        "image": "assets/images/ecovision/urban-gardening.webp",
+        "alt": "Urban or community garden with cultivated plants",
+        "summary": "Urban gardening connects communities with plants and local food systems.",
+        "description": "Community gardens and suitable urban growing spaces can encourage environmental education, social participation and access to locally grown produce. Responsible water use and suitable growing conditions remain important.",
+        "impact": "Urban gardening can support local biodiversity and community engagement.",
+        "action": "Explore school, household or community gardening opportunities.",
+        "keywords": [
+            "urban gardening",
+            "community garden",
+            "plants",
+            "local food",
+            "green cities"
+        ],
+        "sdgs": [
+            2,
+            11,
+            12,
+            15
+        ],
+        "attribution": {
+            "creator": "Dietmar Rabich",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Comox_Street,_Urban_gardening_--_2022_--_1939.jpg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "modifications": "Cropped, resized and converted to WebP; additional WebP compression",
+            "type": "sourced",
+            "verificationStatus": "Licence reviewed by project owner"
+        }
+    }
+]

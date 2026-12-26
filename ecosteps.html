@@ -1,0 +1,759 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Build sustainable everyday habits with the SustainexEcom EcoSteps interactive lifestyle tracker.">
+
+    <meta name="theme-color" content="#e4ebe3">
+
+    <title>EcoSteps | SustainexEcom</title>
+
+    <link rel="icon"
+          href="assets/images/branding/logo.svg"
+          type="image/svg+xml">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <!-- Optimized Google Fonts Loading -->
+
+<link
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'">
+
+<noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
+</noscript>
+
+    <!-- GLOBAL STYLESHEETS -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/neumorphism.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+
+    <!-- PAGE STYLESHEET -->
+
+    <link rel="stylesheet" href="assets/css/ecosteps.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- SHARED NAVIGATION -->
+
+    <header id="site-header"></header>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- =====================================
+             SECTION 01 — ECOSTEPS HERO
+        ====================================== -->
+
+        <section class="ecosteps-hero">
+
+            <div class="container">
+
+                <div class="ecosteps-hero-shell">
+
+                    <div class="ecosteps-hero-content animate-up">
+
+                        <span class="badge">
+                            Everyday Sustainability
+                        </span>
+
+                        <h1>
+                            Small Steps.
+                            <span>Meaningful Change.</span>
+                        </h1>
+
+                        <p>
+                            Sustainable living begins with thoughtful
+                            everyday decisions. Discover practical habits,
+                            track your progress and build a more responsible
+                            lifestyle at your own pace.
+                        </p>
+
+                        <div class="btn-group">
+
+                            <a href="#daily-tracker"
+                               class="btn btn-primary">
+                                Start Today's EcoSteps
+                            </a>
+
+                            <a href="#lifestyle-guide"
+                               class="btn btn-secondary">
+                                Explore Lifestyle Guide
+                            </a>
+
+                        </div>
+
+                        <div class="eco-hero-principles">
+
+                            <span>01 — Rethink</span>
+                            <span>02 — Reduce</span>
+                            <span>03 — Repeat</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="eco-hero-visual">
+
+                        <div class="eco-hero-image">
+
+                            <img
+                                src="assets/images/ecosteps/ecosteps-hero.webp"
+                                alt="Reusable everyday products supporting a sustainable lifestyle"
+                                width="1200"
+                                height="900"
+                                fetchpriority="high">
+
+                        </div>
+
+                        <div class="eco-floating-card">
+
+                            <strong>18</strong>
+
+                            <span>Practical everyday actions</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SECTION 02 — DAILY ACTION TRACKER
+        ====================================== -->
+
+        <section class="section" id="daily-tracker">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="eyebrow">
+                        Your Daily Sustainability Workspace
+                    </span>
+
+                    <h2>Make Today Count</h2>
+
+                    <p>
+                        Choose practical actions that suit your circumstances.
+                        Track your completed habits and celebrate gradual
+                        progress.
+                    </p>
+
+                </div>
+
+                <div class="eco-tracker-shell">
+
+                    <p id="eco-loading" role="status">
+                        Loading sustainable activities...
+                    </p>
+
+                    <div id="eco-tracker-content" hidden>
+
+                        <div class="eco-tracker-heading">
+
+                            <div>
+
+                                <span class="eyebrow">
+                                    Today's Checklist
+                                </span>
+
+                                <h3 id="eco-date"></h3>
+
+                            </div>
+
+                            <button
+                                type="button"
+                                class="eco-reset-button"
+                                id="eco-reset">
+
+                                Reset Progress
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- PROGRESS METRICS -->
+
+                        <div class="eco-metrics"
+                             aria-live="polite">
+
+                            <article class="eco-metric">
+
+                                <span>Available Actions</span>
+
+                                <strong id="eco-total">0</strong>
+
+                                <small>Daily opportunities</small>
+
+                            </article>
+
+                            <article class="eco-metric">
+
+                                <span>Completed</span>
+
+                                <strong id="eco-completed">0</strong>
+
+                                <small>Actions checked</small>
+
+                            </article>
+
+                            <article class="eco-metric">
+
+                                <span>Remaining</span>
+
+                                <strong id="eco-remaining">0</strong>
+
+                                <small>Available activities</small>
+
+                            </article>
+
+                            <article class="eco-metric">
+
+                                <span>Daily Progress</span>
+
+                                <strong id="eco-percentage">0%</strong>
+
+                                <small>Checklist completion</small>
+
+                            </article>
+
+                        </div>
+
+
+                        <!-- PROGRESS BAR -->
+
+                        <div class="eco-progress-panel">
+
+                            <div class="eco-progress-heading">
+
+                                <h3>Your Daily Progress</h3>
+
+                                <span id="eco-progress-label">0%</span>
+
+                            </div>
+
+                            <div
+                                class="eco-progress-track"
+                                id="eco-progress-track"
+                                role="progressbar"
+                                aria-label="Daily sustainability progress"
+                                aria-valuemin="0"
+                                aria-valuemax="100"
+                                aria-valuenow="0">
+
+                                <div
+                                    class="eco-progress-fill"
+                                    id="eco-progress-fill">
+                                </div>
+
+                            </div>
+
+                            <p id="eco-message" role="status">
+                                Start with an action that works for you.
+                            </p>
+
+                        </div>
+
+
+                        <!-- SEARCH AND CATEGORY FILTERS -->
+
+                        <div class="eco-toolbar">
+
+                            <div>
+
+                                <label for="eco-search">
+                                    Find an activity
+                                </label>
+
+                                <input
+                                    type="search"
+                                    id="eco-search"
+                                    placeholder="Search sustainable actions...">
+
+                            </div>
+
+                            <div>
+
+                                <label for="eco-category">
+                                    Activity category
+                                </label>
+
+                                <select id="eco-category">
+
+                                    <option value="all">
+                                        All Categories
+                                    </option>
+
+                                    <option value="shopping">
+                                        Responsible Shopping
+                                    </option>
+
+                                    <option value="waste">
+                                        Waste Management
+                                    </option>
+
+                                    <option value="water">
+                                        Water Conservation
+                                    </option>
+
+                                    <option value="energy">
+                                        Energy Conservation
+                                    </option>
+
+                                    <option value="transport">
+                                        Sustainable Transport
+                                    </option>
+
+                                    <option value="food">
+                                        Food Waste Prevention
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="eco-filter-option">
+
+                                <label>
+
+                                    <input
+                                        type="checkbox"
+                                        id="eco-pending-only">
+
+                                    Show incomplete actions only
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                        <p id="eco-result-count"
+                           class="eco-result-count"
+                           aria-live="polite">
+                        </p>
+
+
+                        <!-- DYNAMIC ACTIVITY CARDS -->
+
+                        <div class="eco-actions-grid"
+                             id="eco-actions-grid">
+                        </div>
+
+
+                        <!-- PRIVACY AND DATA TRANSPARENCY -->
+
+                        <div class="eco-storage-note">
+
+                            <strong>Privacy and progress</strong>
+
+                            <p id="eco-storage-status">
+                                Progress is stored locally in your browser.
+                                No account or personal information is required.
+                            </p>
+
+                            <p>
+                                Completion percentages represent checked
+                                activities, not measured environmental savings.
+                                Completing every activity is optional.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <noscript>
+                        JavaScript is required for the interactive tracker.
+                        The lifestyle guide below remains available.
+                    </noscript>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SECTION 03 — LIFESTYLE GUIDE
+        ====================================== -->
+
+        <section class="section" id="lifestyle-guide">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="eyebrow">
+                        Practical Environmental Solutions
+                    </span>
+
+                    <h2>Build a Sustainable Lifestyle</h2>
+
+                    <p>
+                        Explore responsible practices across everyday
+                        consumption, household resources and transportation.
+                    </p>
+
+                </div>
+
+                <div class="eco-guide-grid">
+
+
+                    <!-- RESPONSIBLE SHOPPING -->
+
+                    <article class="eco-guide-card">
+
+                        <img
+                            src="assets/images/ecosteps/responsible-shopping.webp"
+                            alt="Reusable bags and responsibly packaged groceries"
+                            width="800"
+                            height="600"
+                            loading="lazy">
+
+                        <div class="eco-guide-body">
+
+                            <span class="badge">Consumption</span>
+
+                            <h3>Responsible Shopping</h3>
+
+                            <ul>
+                                <li>Choose durable and repairable products.</li>
+                                <li>Compare packaging and material choices.</li>
+                                <li>Avoid unnecessary purchases.</li>
+                                <li>Reuse existing shopping bags.</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- WASTE MANAGEMENT -->
+
+                    <article class="eco-guide-card">
+
+                        <img
+                            src="assets/images/ecosteps/waste-segregation.webp"
+                            alt="Separate containers for household waste"
+                            width="800"
+                            height="600"
+                            loading="lazy">
+
+                        <div class="eco-guide-body">
+
+                            <span class="badge">Circular Economy</span>
+
+                            <h3>Responsible Waste Management</h3>
+
+                            <ul>
+                                <li>Prevent waste wherever possible.</li>
+                                <li>Reuse and repair suitable products.</li>
+                                <li>Follow local waste segregation rules.</li>
+                                <li>Use authorized recycling services.</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- WATER CONSERVATION -->
+
+                    <article class="eco-guide-card">
+
+                        <img
+                            src="assets/images/ecosteps/water-conservation.webp"
+                            alt="Household water conservation"
+                            width="800"
+                            height="600"
+                            loading="lazy">
+
+                        <div class="eco-guide-body">
+
+                            <span class="badge">Natural Resources</span>
+
+                            <h3>Water Conservation</h3>
+
+                            <ul>
+                                <li>Turn off taps when not needed.</li>
+                                <li>Report leaks for appropriate repair.</li>
+                                <li>Avoid unnecessary water consumption.</li>
+                                <li>Protect drinking water quality.</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- ENERGY CONSERVATION -->
+
+                    <article class="eco-guide-card">
+
+                        <img
+                            src="assets/images/ecosteps/energy-conservation.webp"
+                            alt="Naturally illuminated energy-efficient home"
+                            width="800"
+                            height="600"
+                            loading="lazy">
+
+                        <div class="eco-guide-body">
+
+                            <span class="badge">Energy Efficiency</span>
+
+                            <h3>Responsible Energy Use</h3>
+
+                            <ul>
+                                <li>Switch off unnecessary lighting.</li>
+                                <li>Use natural daylight when suitable.</li>
+                                <li>Enable device power-saving settings.</li>
+                                <li>Consider energy efficiency when replacing appliances.</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- SUSTAINABLE TRANSPORT -->
+
+                    <article class="eco-guide-card">
+
+                        <img
+                            src="assets/images/ecosteps/sustainable-transport.webp"
+                            alt="Environmentally responsible urban transportation"
+                            width="800"
+                            height="600"
+                            loading="lazy">
+
+                        <div class="eco-guide-body">
+
+                            <span class="badge">Green Mobility</span>
+
+                            <h3>Sustainable Transportation</h3>
+
+                            <ul>
+                                <li>Explore suitable public transport.</li>
+                                <li>Walk when conditions are safe.</li>
+                                <li>Combine planned journeys.</li>
+                                <li>Consider accessibility and travel needs.</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- FOOD WASTE PREVENTION -->
+
+                    <article class="eco-guide-card eco-guide-text">
+
+                        <span class="eyebrow">
+                            Responsible Consumption
+                        </span>
+
+                        <h3>Prevent Food Waste</h3>
+
+                        <p>
+                            Thoughtful meal planning and appropriate food
+                            storage can help reduce avoidable waste.
+                        </p>
+
+                        <ul>
+                            <li>Plan purchases around household needs.</li>
+                            <li>Check available ingredients.</li>
+                            <li>Follow food storage instructions.</li>
+                            <li>Respect food safety and expiry information.</li>
+                        </ul>
+
+                        <a href="#daily-tracker"
+                           class="btn btn-secondary">
+
+                            Explore Daily Actions
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SECTION 04 — HABIT FRAMEWORK
+        ====================================== -->
+
+        <section class="section" id="habit-framework">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="eyebrow">
+                        Sustainable Habit Framework
+                    </span>
+
+                    <h2>Turn Awareness into Action</h2>
+
+                </div>
+
+                <div class="eco-framework-grid">
+
+                    <article class="eco-framework-card">
+
+                        <span>01</span>
+
+                        <h3>Observe</h3>
+
+                        <p>
+                            Understand your everyday consumption
+                            and resource usage.
+                        </p>
+
+                    </article>
+
+                    <article class="eco-framework-card">
+
+                        <span>02</span>
+
+                        <h3>Choose</h3>
+
+                        <p>
+                            Select practical alternatives that
+                            suit your circumstances.
+                        </p>
+
+                    </article>
+
+                    <article class="eco-framework-card">
+
+                        <span>03</span>
+
+                        <h3>Practice</h3>
+
+                        <p>
+                            Gradually incorporate responsible
+                            actions into everyday routines.
+                        </p>
+
+                    </article>
+
+                    <article class="eco-framework-card">
+
+                        <span>04</span>
+
+                        <h3>Reflect</h3>
+
+                        <p>
+                            Review your habits and identify
+                            opportunities for improvement.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SECTION 05 — CALL TO ACTION
+        ====================================== -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="eco-final-cta">
+
+                    <span class="eyebrow">
+                        Continue Your Sustainability Journey
+                    </span>
+
+                    <h2>
+                        Better Decisions Begin with Better Awareness.
+                    </h2>
+
+                    <p>
+                        Explore environmental innovation, scientific research
+                        and sustainable product development.
+                    </p>
+
+                    <div class="btn-group">
+
+                        <a href="projects.html"
+                           class="btn btn-primary">
+
+                            Explore EcoProjects
+
+                        </a>
+
+                        <a href="ecolabs.html"
+                           class="btn btn-secondary">
+
+                            Discover EcoLabs
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SHARED FOOTER -->
+
+    <footer id="site-footer"></footer>
+
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/animations.js" defer></script>
+    <script src="assets/js/ecosteps.js" defer></script>
+
+</body>
+
+</html>

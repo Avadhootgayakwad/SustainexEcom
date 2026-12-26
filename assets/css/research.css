@@ -1,0 +1,476 @@
+/* ==================================================
+   SUSTAINEXECOM
+   ENVIRONMENTAL RESEARCH INTERFACE
+================================================== */
+
+.research-shell {
+    min-width: 0;
+    padding: clamp(1rem, 3vw, 2.5rem);
+    border-radius: var(--radius-2xl);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-lg);
+}
+
+
+/* RESEARCH STATISTICS */
+
+.research-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.research-stat {
+    min-width: 0;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.research-stat strong {
+    display: block;
+    margin-bottom: 10px;
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    color: var(--color-primary);
+}
+
+.research-stat span {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-muted);
+}
+
+
+/* SEARCH TOOLBAR */
+
+.research-toolbar {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    padding: 24px;
+    margin-bottom: 25px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-inset);
+}
+
+.research-control {
+    min-width: 0;
+}
+
+.research-control label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    font-weight: 750;
+}
+
+.research-control input,
+.research-control select {
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 16px;
+    border: 1px solid #a5b5a5;
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    color: var(--color-text);
+    box-shadow: var(--shadow-inset);
+}
+
+.research-result-count {
+    margin-bottom: 25px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-muted);
+}
+
+
+/* RESEARCH GRID */
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 28px;
+}
+
+.research-card {
+    min-width: 0;
+    border-radius: var(--radius-xl);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-normal);
+}
+
+.law-card {
+    padding: 24px;
+}
+
+@media (hover: hover) {
+    .research-card:hover {
+        transform: translateY(-4px);
+    }
+}
+
+.research-card-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.research-year {
+    display: grid;
+    place-items: center;
+    min-width: 65px;
+    min-height: 48px;
+    padding: 8px 12px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-inset);
+    color: var(--color-primary);
+    font-weight: 800;
+}
+
+.research-category {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-primary);
+}
+
+.research-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+    line-height: 1.4;
+}
+
+.research-type {
+    margin-bottom: 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-muted);
+}
+
+.research-description {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: var(--color-muted);
+}
+
+
+/* EXPANDABLE RESEARCH DETAILS */
+
+.research-details {
+    margin-block: 20px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-inset);
+}
+
+.research-details summary {
+    min-height: 48px;
+    padding: 14px 16px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 750;
+    color: var(--color-primary);
+}
+
+.research-details-body {
+    padding: 0 18px 20px;
+    font-size: 0.85rem;
+}
+
+.research-details-body ul {
+    padding-left: 18px;
+    margin-block: 12px;
+}
+
+.research-details-body li {
+    margin-bottom: 8px;
+}
+
+.research-details-body h4 {
+    margin-block: 15px 8px;
+    font-size: 0.9rem;
+}
+
+
+/* SOURCE LINKS */
+
+.research-source {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 48px;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.research-source:hover {
+    box-shadow: var(--shadow-inset);
+}
+
+.research-source-name {
+    display: block;
+    margin-top: 12px;
+    font-size: 0.7rem;
+    color: var(--color-muted);
+}
+
+
+/* TIMELINE */
+
+.research-timeline-section {
+    margin-top: 55px;
+}
+
+.research-timeline-section > h3 {
+    margin-bottom: 12px;
+}
+
+.research-timeline-section > p {
+    margin-bottom: 30px;
+    color: var(--color-muted);
+}
+
+.research-timeline {
+    position: relative;
+    list-style: none;
+    display: grid;
+    gap: 22px;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr);
+    align-items: start;
+    gap: 25px;
+}
+
+.timeline-year {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 55px;
+    padding: 10px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-inset);
+    color: var(--color-primary);
+    font-weight: 800;
+}
+
+.timeline-content {
+    padding: 20px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.timeline-content h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.timeline-content p {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+}
+
+
+/* CASE STUDY CARDS */
+
+.case-card {
+    padding: 12px;
+}
+
+.case-image {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: var(--color-primary-light);
+}
+
+.case-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.case-image figcaption {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    padding: 5px 9px;
+    border-radius: var(--radius-sm);
+    background: var(--color-surface-light);
+    color: var(--color-heading);
+    font-size: 0.65rem;
+}
+
+.case-image-unavailable::before {
+    content: "Image unavailable";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: var(--color-primary);
+    font-size: 0.85rem;
+}
+
+.case-card-body {
+    padding: 20px 12px 12px;
+}
+
+.case-location {
+    font-size: 0.75rem;
+    font-weight: 750;
+    color: var(--color-muted);
+}
+
+.case-highlight {
+    padding: 22px 16px;
+    margin-block: 20px;
+    text-align: center;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-inset);
+}
+
+.case-highlight strong {
+    display: block;
+    margin-bottom: 10px;
+    font-family: var(--font-heading);
+    font-size: clamp(1.2rem, 2vw, 1.9rem);
+    line-height: 1.3;
+    color: var(--color-primary);
+    overflow-wrap: anywhere;
+}
+
+.case-highlight small {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--color-muted);
+}
+
+.case-card h4 {
+    margin-block: 18px 8px;
+    font-size: 0.9rem;
+}
+
+.case-card p {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+}
+
+
+/* EMPTY AND TRANSPARENCY STATES */
+
+.research-empty {
+    grid-column: 1 / -1;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-inset);
+}
+
+.research-notice {
+    margin-top: 35px;
+    padding: 22px;
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-inset);
+}
+
+.research-notice h3 {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.research-notice p {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .research-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .research-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .research-toolbar {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 18px;
+    }
+
+    .research-shell {
+        border-radius: var(--radius-lg);
+    }
+
+    .research-stats {
+        gap: 15px;
+    }
+
+    .research-stat {
+        padding: 20px 10px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .research-stats {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .timeline-item {
+        grid-template-columns: 65px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .timeline-content {
+        padding: 15px;
+    }
+
+    .law-card {
+        padding: 18px;
+    }
+
+    .research-grid {
+        gap: 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .research-card {
+        transition: none;
+    }
+
+    .research-card:hover {
+        transform: none;
+    }
+
+}

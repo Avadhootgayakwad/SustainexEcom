@@ -1,0 +1,25 @@
+﻿Resource_ID,Title,Organization,Category,Scope,Source_URL,Featured,SDGs,Live_Verification
+RES-001,"Ministry of Environment, Forest and Climate Change",MoEFCC,government,India,https://moef.gov.in/,True,"13, 15, 16",Pending documented verification
+RES-002,Central Pollution Control Board,CPCB,government,India,https://cpcb.nic.in/,False,"3, 6, 11, 12",Pending documented verification
+RES-003,Ministry of New and Renewable Energy,MNRE,government,India,https://mnre.gov.in/,False,"7, 9, 13",Pending documented verification
+RES-004,National Biodiversity Authority,NBA,government,India,https://nbaindia.org/,False,"14, 15, 16",Pending documented verification
+RES-005,United Nations Environment Programme,UNEP,international,Global,https://www.unep.org/,True,"12, 13, 14, 15, 17",Pending documented verification
+RES-006,United Nations Sustainable Development Goals,United Nations,international,Global,https://sdgs.un.org/goals,False,"6, 7, 11, 12, 13, 14, 15, 17",Pending documented verification
+RES-007,International Renewable Energy Agency,IRENA,international,Global,https://www.irena.org/,False,"7, 9, 13, 17",Pending documented verification
+RES-008,United Nations Climate Change,UNFCCC,international,Global,https://unfccc.int/,False,"13, 17",Pending documented verification
+RES-009,Intergovernmental Panel on Climate Change,IPCC,research,Global,https://www.ipcc.ch/,True,"7, 13, 15",Pending documented verification
+RES-010,NASA Earth Observatory,NASA,research,Global,https://earthobservatory.nasa.gov/,False,"13, 14, 15",Pending documented verification
+RES-011,World Resources Institute,WRI,research,Global,https://www.wri.org/,False,"2, 6, 11, 13, 15",Pending documented verification
+RES-012,The Energy and Resources Institute,TERI,research,India,https://www.teriin.org/,False,"7, 9, 12, 13",Pending documented verification
+RES-013,World Bank Open Data,World Bank,data,Global,https://data.worldbank.org/,True,"6, 7, 11, 13, 17",Pending documented verification
+RES-014,Our World in Data,Our World in Data,data,Global,https://ourworldindata.org/,False,"3, 7, 12, 13",Pending documented verification
+RES-015,Open Government Data Platform India,Government of India,data,India,https://www.data.gov.in/,False,"6, 9, 11, 16, 17",Pending documented verification
+RES-016,Copernicus Climate Data Store,Copernicus Climate Change Service,data,Global,https://cds.climate.copernicus.eu/,False,"9, 13, 17",Pending documented verification
+RES-017,UN Climate Change Learning Partnership,UN CC:Learn,education,Global,https://www.uncclearn.org/,True,"4, 13, 17",Pending documented verification
+RES-018,UNESCO Education for Sustainable Development,UNESCO,education,Global,https://www.unesco.org/en/sustainable-development/education,False,"4, 12, 13",Pending documented verification
+RES-019,National Programme on Technology Enhanced Learning,NPTEL,education,India,https://nptel.ac.in/,False,"4, 7, 9",Pending documented verification
+RES-020,NASA Earth Science,NASA Science,education,Global,https://science.nasa.gov/earth/,False,"4, 13, 14, 15",Pending documented verification
+RES-021,ActNow,United Nations ActNow,action,Global,https://www.un.org/en/actnow,True,"11, 12, 13",Pending documented verification
+RES-022,World Wide Fund for Nature,WWF,action,Global,https://wwf.panda.org/,False,"13, 14, 15",Pending documented verification
+RES-023,The Nature Conservancy,The Nature Conservancy,action,Global,https://www.nature.org/,False,"6, 13, 14, 15",Pending documented verification
+RES-024,Mission LiFE,Government of India - Mission LiFE,action,India,https://missionlife-moefcc.nic.in/,False,"11, 12, 13",Pending documented verification

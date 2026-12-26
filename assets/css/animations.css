@@ -1,0 +1,141 @@
+/* ==================================================
+   SUSTAINEXECOM ANIMATION SYSTEM
+================================================== */
+
+/* Fade in */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+/* Fade and move upward */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Floating movement */
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+/* Soft scaling */
+
+@keyframes scaleIn {
+
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+/* Animation utility classes */
+
+.animate-fade {
+    animation: fadeIn 700ms ease both;
+}
+
+.animate-up {
+    animation: fadeUp 800ms ease both;
+}
+
+.animate-scale {
+    animation: scaleIn 700ms ease both;
+}
+
+.animate-float {
+    animation: float 4s ease-in-out 2;
+}
+
+/* Animation delays */
+
+.delay-1 {
+    animation-delay: 100ms;
+}
+
+.delay-2 {
+    animation-delay: 200ms;
+}
+
+.delay-3 {
+    animation-delay: 300ms;
+}
+
+.delay-4 {
+    animation-delay: 400ms;
+}
+
+/* Scroll reveal animation */
+
+.reveal {
+    opacity: 1;
+    transform: none;
+}
+
+.js-reveal .reveal {
+    opacity: 0;
+    transform: translateY(25px);
+
+    transition:
+        opacity 600ms ease,
+        transform 600ms ease;
+}
+
+.js-reveal .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .js-reveal .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+}

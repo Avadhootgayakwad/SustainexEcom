@@ -1,0 +1,138 @@
+[
+    {
+        "id": "water-act",
+        "title": "Water (Prevention and Control of Pollution) Act",
+        "year": 1974,
+        "jurisdiction": "India",
+        "type": "National Legislation",
+        "category": "Water Pollution",
+        "objective": "Prevent and control water pollution and maintain or restore water quality.",
+        "provisions": [
+            "Establishment of pollution control boards.",
+            "Regulation of pollutant discharge into water bodies.",
+            "Monitoring and enforcement of applicable water pollution standards."
+        ],
+        "retailRelevance": "Businesses should manage wastewater responsibly and comply with applicable discharge requirements.",
+        "source": "India Code",
+        "url": "https://www.indiacode.nic.in/"
+    },
+    {
+        "id": "air-act",
+        "title": "Air (Prevention and Control of Pollution) Act",
+        "year": 1981,
+        "jurisdiction": "India",
+        "type": "National Legislation",
+        "category": "Air Pollution",
+        "objective": "Prevent, control and reduce air pollution.",
+        "provisions": [
+            "Establishment and implementation of air pollution control measures.",
+            "Regulation of emissions from applicable industrial facilities.",
+            "Monitoring of air quality and enforcement of emission standards."
+        ],
+        "retailRelevance": "Retail supply chains can support cleaner transportation and responsible emission management.",
+        "source": "India Code",
+        "url": "https://www.indiacode.nic.in/"
+    },
+    {
+        "id": "environment-act",
+        "title": "Environment (Protection) Act",
+        "year": 1986,
+        "jurisdiction": "India",
+        "type": "National Legislation",
+        "category": "Environmental Protection",
+        "objective": "Provide a framework for protecting and improving environmental quality.",
+        "provisions": [
+            "Government authority to establish environmental standards.",
+            "Regulation of activities affecting environmental quality.",
+            "Environmental monitoring and enforcement mechanisms."
+        ],
+        "retailRelevance": "Businesses should evaluate the environmental effects of their operations, materials and supply chains.",
+        "source": "India Code",
+        "url": "https://www.indiacode.nic.in/"
+    },
+    {
+        "id": "plastic-rules",
+        "title": "Plastic Waste Management Rules",
+        "year": 2016,
+        "jurisdiction": "India",
+        "type": "Environmental Rules",
+        "category": "Plastic Waste",
+        "objective": "Improve plastic waste management and reduce environmental impacts associated with plastic products.",
+        "provisions": [
+            "Responsibilities for plastic waste collection and management.",
+            "Extended producer responsibility requirements under applicable provisions and amendments.",
+            "Restrictions on specified plastic products under applicable rules and amendments."
+        ],
+        "retailRelevance": "Retailers should evaluate packaging choices and comply with applicable plastic waste requirements.",
+        "source": "Ministry of Environment, Forest and Climate Change",
+        "url": "https://moef.gov.in/"
+    },
+    {
+        "id": "solid-waste-rules",
+        "title": "Solid Waste Management Rules",
+        "year": 2016,
+        "jurisdiction": "India",
+        "type": "Environmental Rules - Historical Framework",
+        "category": "Waste Management",
+        "objective": "Establish a framework for responsible solid waste collection, segregation, processing and disposal.",
+        "provisions": [
+            "Segregation of waste at its source.",
+            "Responsible collection and processing of solid waste.",
+            "Defined responsibilities for waste generators and local authorities."
+        ],
+        "retailRelevance": "Retail establishments should segregate waste and follow current local waste management requirements.",
+        "source": "Ministry of Environment, Forest and Climate Change",
+        "url": "https://moef.gov.in/"
+    },
+    {
+        "id": "montreal-protocol",
+        "title": "Montreal Protocol",
+        "year": 1987,
+        "jurisdiction": "International",
+        "type": "International Treaty",
+        "category": "Atmospheric Protection",
+        "objective": "Protect the ozone layer by controlling ozone-depleting substances.",
+        "provisions": [
+            "Control of production and consumption of specified substances.",
+            "Progressive phase-out schedules for controlled ozone-depleting substances.",
+            "International cooperation and implementation support."
+        ],
+        "retailRelevance": "Businesses can support responsible refrigeration and cooling equipment management.",
+        "source": "UNEP Ozone Secretariat",
+        "url": "https://ozone.unep.org/"
+    },
+    {
+        "id": "kyoto-protocol",
+        "title": "Kyoto Protocol",
+        "year": 1997,
+        "jurisdiction": "International",
+        "type": "International Treaty",
+        "category": "Climate Change",
+        "objective": "Address climate change through greenhouse gas emission reduction commitments for specified developed countries.",
+        "provisions": [
+            "Emission reduction commitments for participating developed countries.",
+            "Greenhouse gas reporting and monitoring mechanisms.",
+            "International mechanisms supporting emission reduction activities."
+        ],
+        "retailRelevance": "Businesses can contribute to broader climate objectives through energy efficiency and emission monitoring.",
+        "source": "United Nations Framework Convention on Climate Change",
+        "url": "https://unfccc.int/kyoto_protocol"
+    },
+    {
+        "id": "paris-agreement",
+        "title": "Paris Agreement",
+        "year": 2015,
+        "jurisdiction": "International",
+        "type": "International Treaty",
+        "category": "Climate Change",
+        "objective": "Strengthen the global response to climate change and limit global temperature rise.",
+        "provisions": [
+            "Nationally determined contributions to climate action.",
+            "Climate adaptation and resilience measures.",
+            "Transparency and periodic assessment of collective progress."
+        ],
+        "retailRelevance": "Retail businesses can support climate action through responsible sourcing, energy efficiency and sustainable operations.",
+        "source": "United Nations Framework Convention on Climate Change",
+        "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+    }
+]

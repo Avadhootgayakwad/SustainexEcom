@@ -1,0 +1,13 @@
+﻿research_id,title,category,organization,reference_url,reference_domain,maturity,evidence,checks_passed,total_checks,metadata_status,failed_checks,scientific_review
+LAB-001,Plant-Based Biodegradable Packaging,packaging,European Environment Agency,https://www.eea.europa.eu/,www.eea.europa.eu,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-002,Cellulose-Based Packaging Materials,packaging,Food and Agriculture Organization,https://www.fao.org/,www.fao.org,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-003,Mycelium-Based Sustainable Materials,biomaterials,USDA Agricultural Research Service,https://www.ars.usda.gov/,www.ars.usda.gov,Early commercial,Emerging research,13,13,PASS,,Pending manual verification
+LAB-004,Algae-Derived Bioplastics,biomaterials,US Department of Energy,https://www.energy.gov/,www.energy.gov,Research and development,Emerging research,13,13,PASS,,Pending manual verification
+LAB-005,Solar Photovoltaic Technology,energy,International Renewable Energy Agency,https://www.irena.org/,www.irena.org,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-006,Wind Energy Conversion Systems,energy,International Energy Agency,https://www.iea.org/,www.iea.org,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-007,Membrane-Based Water Treatment,water,United States Environmental Protection Agency,https://www.epa.gov/,www.epa.gov,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-008,Constructed Wetland Treatment Systems,water,United States Environmental Protection Agency,https://www.epa.gov/,www.epa.gov,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-009,Recycled Textile Manufacturing,circular,United Nations Environment Programme,https://www.unep.org/,www.unep.org,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-010,Closed-Loop Textile Recycling,circular,European Environment Agency,https://www.eea.europa.eu/,www.eea.europa.eu,Early commercial,Emerging research,13,13,PASS,,Pending manual verification
+LAB-011,Carbon Capture and Storage,carbon,International Energy Agency,https://www.iea.org/,www.iea.org,Commercial,Established research,13,13,PASS,,Pending manual verification
+LAB-012,Direct Air Carbon Capture,carbon,International Energy Agency,https://www.iea.org/,www.iea.org,Early commercial,Emerging research,13,13,PASS,,Pending manual verification
